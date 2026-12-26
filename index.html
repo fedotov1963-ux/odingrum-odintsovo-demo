@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Одингрум — груминг-салон в Одинцово | Ольга, грумер с 10-летним опытом</title>
+<meta name="description" content="Груминг-салон Одингрум в Одинцово: стрижка собак и кошек, тримминг, экспресс-линька. Мастер Ольга, награды выставок. Бульвар Любы Новосёловой, 18. Онлайн-запись.">
+<style>
+  :root{
+    --green:#1e5c40; --green-d:#143e2c; --green-l:#e8f2ec; --gold:#c8a24a;
+    --ink:#1d2521; --muted:#5c6b62; --cream:#faf7f0; --radius:18px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  section{padding:64px 0}
+  h2{font-size:clamp(26px,4vw,38px);line-height:1.2;margin-bottom:8px;text-align:center}
+  .sub{color:var(--muted);max-width:640px;margin:0 auto 36px;text-align:center}
+
+  /* шапка */
+  header{position:sticky;top:0;z-index:50;background:rgba(250,247,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e7e0d2}
+  .nav{display:flex;align-items:center;gap:24px;height:64px}
+  .logo{font-weight:800;font-size:20px;color:var(--green);letter-spacing:.4px;text-decoration:none}
+  .logo span{color:var(--gold)}
+  .nav a.nl{color:var(--ink);text-decoration:none;font-size:14px;opacity:.8}
+  .nav a.nl:hover{opacity:1;color:var(--green)}
+  .nav .tel{margin-left:auto;font-weight:700;color:var(--green);text-decoration:none;font-size:15px;white-space:nowrap}
+  .btn{display:inline-block;background:var(--green);color:#fff!important;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;border:none;cursor:pointer;transition:.2s}
+  .btn:hover{background:var(--green-d);transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:var(--green)!important;border:2px solid var(--green)}
+  .btn.gold{background:var(--gold);color:var(--green-d)!important}
+
+  /* герой */
+  .hero{background:linear-gradient(120deg,var(--green-d) 0%,var(--green) 60%,#2a7350 100%);color:#fff;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:56px}
+  .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 14px;border-radius:999px;font-size:13px;margin-bottom:18px}
+  .hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.12;margin-bottom:16px;text-align:center}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero-text{text-align:center}
+  .hero p.lead{font-size:17px;opacity:.92;max-width:520px;margin:0 auto 28px;text-align:center}
+  .hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);transform:rotate(1.5deg)}
+  .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;justify-content:center}
+  .stat b{font-size:26px;display:block}
+  .stat span{font-size:13px;opacity:.8}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+
+  /* доверие */
+  .trust{background:#fff}
+  .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .trust-card{background:var(--cream);border-radius:var(--radius);padding:22px;border:1px solid #eee6d6}
+  .trust-card b{color:var(--green);display:block;margin-bottom:6px;font-size:16px;text-align:center}
+  .trust-card p{font-size:14px;color:var(--muted)}
+
+  /* услуги */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .svc{background:#fff;border-radius:var(--radius);padding:26px;border:1px solid #ece4d4;transition:.2s;text-align:center}
+  .svc:hover{box-shadow:0 12px 30px rgba(30,92,64,.12);transform:translateY(-3px)}
+  .svc .ic{font-size:28px;margin-bottom:12px}
+  .svc h3{font-size:18px;margin-bottom:8px}
+  .svc p{font-size:14px;color:var(--muted)}
+  .svc .price{margin-top:14px;font-size:14px;color:var(--green);font-weight:600}
+  .price-note{margin-top:22px;font-size:14px;color:var(--muted);background:var(--green-l);border-radius:12px;padding:14px 18px}
+
+  /* мастер + награды */
+  .master-sec{background:var(--green-d);color:#fff}
+  .master-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .master-grid h2{color:#fff}
+  .master-grid p{opacity:.9;margin-bottom:14px}
+  .master-grid .sub{color:rgba(255,255,255,.7)}
+  .award-imgs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .award-imgs img{border-radius:14px;height:200px;width:100%;object-fit:cover}
+  .award-tag{display:inline-block;background:rgba(200,162,74,.18);border:1px solid var(--gold);color:var(--gold);padding:6px 14px;border-radius:999px;font-size:13px;margin:4px 6px 4px 0}
+  .award-tags{text-align:center}
+
+  /* галерея */
+  .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .gal img{border-radius:14px;height:230px;width:100%;object-fit:cover;transition:.25s;cursor:zoom-in}
+  .gal img:hover{transform:scale(1.03)}
+
+  /* отзывы */
+  .reviews{background:#fff}
+  .rev-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .rev{background:var(--cream);border-radius:var(--radius);padding:24px;border:1px solid #eee6d6}
+  .rev .stars{color:var(--gold);font-size:15px;letter-spacing:2px}
+  .rev p{font-size:15px;margin:10px 0 14px;font-style:italic}
+  .rev b{font-size:14px}
+  .rev small{color:var(--muted);margin-left:8px}
+
+  /* запись */
+  .booking{background:linear-gradient(120deg,var(--green) 0%,var(--green-d) 100%);color:#fff}
+  .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .booking h2{color:#fff}
+  .booking .sub{color:rgba(255,255,255,.75)}
+  form{background:#fff;border-radius:var(--radius);padding:28px;color:var(--ink)}
+  .fld{margin-bottom:14px}
+  .fld label{display:block;font-size:13px;font-weight:600;margin-bottom:5px;color:var(--muted)}
+  .fld select,.fld input{width:100%;padding:11px 14px;border:1.5px solid #ddd5c4;border-radius:10px;font-size:15px;font-family:inherit;background:#fff}
+  .fld select:focus,.fld input:focus{outline:none;border-color:var(--green)}
+  .fld-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .form-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+  .hint{font-size:12.5px;color:var(--muted);margin-top:12px}
+  .queue-box{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:22px;margin-top:24px}
+  .queue-box b{color:var(--gold)}
+
+  /* контакты */
+  .contacts-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+  .c-item{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start}
+  .c-item .ic{font-size:22px}
+  .c-item b{display:block}
+  .c-item span,.c-item a{color:var(--muted);font-size:14.5px;text-decoration:none}
+  .map-ph{border-radius:var(--radius);overflow:hidden;height:100%;min-height:320px}
+  .map-ph img{width:100%;height:100%;object-fit:cover}
+
+  footer{background:var(--green-d);color:rgba(255,255,255,.7);padding:26px 0;font-size:13px;text-align:center}
+  footer b{color:#fff}
+
+  @media(max-width:900px){
+    .hero .wrap,.master-grid,.book-grid,.contacts-grid{grid-template-columns:1fr}
+    .trust-grid,.services-grid{grid-template-columns:1fr 1fr}
+    .gal{grid-template-columns:1fr 1fr}
+    .rev-grid{grid-template-columns:1fr}
+    .nav a.nl{display:none}
+  }
+  @media(max-width:560px){
+    .trust-grid,.services-grid{grid-template-columns:1fr}
+    .gal img{height:180px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">ОДИН<span>ГРУМ</span></a>
+    <a class="nl" href="#services">Услуги</a>
+    <a class="nl" href="#master">Мастер</a>
+    <a class="nl" href="#works">Работы</a>
+    <a class="nl" href="#reviews">Отзывы</a>
+    <a class="nl" href="#contacts">Контакты</a>
+    <a class="tel" href="tel:+79013311500">+7 (901) 331-15-00</a>
+  </div>
+</header>
+
+<!-- ГЕРОЙ -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="badge">🐾 Груминг-салон в Одинцово · работаем с 2012 года</span>
+      <h1>Стрижка, за которой к нам едут <em>через весь город</em></h1>
+      <p class="lead">Грумер Ольга — более 10 лет опыта, награды выставочного груминга. Собаки, кошки, кролики и морские свинки. Точную стоимость мастер называет до начала работы.</p>
+      <div class="cta-row">
+        <a class="btn gold" href="#booking">Записаться онлайн</a>
+        <a class="btn ghost" style="color:#fff!important;border-color:rgba(255,255,255,.6)" href="https://wa.me/79013311500" target="_blank" rel="noopener">Написать в WhatsApp</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>4,4 ★</b><span>51 оценка на Яндекс.Картах</span></div>
+        <div class="stat"><b>10+ лет</b><span>опыт мастера</span></div>
+        <div class="stat"><b>~ неделя</b><span>запись заранее — очередь</span></div>
+      </div>
+    </div>
+    <div class="hero-img"><img src="assets/hero.jpg" alt="Вход в груминг-салон Одингрум, бульвар Любы Новосёловой, 18"></div>
+  </div>
+</section>
+
+<!-- ДОВЕРИЕ -->
+<section class="trust">
+  <div class="wrap">
+    <h2>Почему «Одингрум», а не ближайший зоосалон</h2>
+    <p class="sub">Слова наших клиентов — лучшее описание.</p>
+    <div class="trust-grid">
+      <div class="trust-card"><b>«Обошёл все салоны»</b><p>«Я обошел все салоны и никогда меня и близко так не стригли. Всё, что было до этого — даже не уровень» — отзыв с Яндекс.Карт.</p></div>
+      <div class="trust-card"><b>Один мастер — вся ответственность</b><p>Вашего питомца от начала до конца ведёт Ольга — без передачи «ученикам» и очередей внутри салона.</p></div>
+      <div class="trust-card"><b>Профессиональная косметика</b><p>Подбираем шампуни и маски под тип шерсти и проблемы кожи — и подскажем, чем ухаживать дома.</p></div>
+      <div class="trust-card"><b>Награды выставок</b><p>Студия украшена кубками и наградными розетками победителей выставок — уровень подтверждён экспертами.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- УСЛУГИ -->
+<section id="services">
+  <div class="wrap">
+    <h2>Услуги и цены</h2>
+    <p class="sub">Стоимость зависит от породы, размера и состояния шерсти — ориентиры ниже, точную цену мастер называет до начала работы.</p>
+    <div class="services-grid">
+      <div class="svc"><div class="ic">✂️</div><h3>Стрижка собак</h3><p>Модельная и гигиеническая стрижка любой сложности, любые породы.</p><div class="price">от 1 500 ₽</div></div>
+      <div class="svc"><div class="ic">🐈</div><h3>Стрижка кошек</h3><p>Даже тревожных котов: спокойно, без растяжек и седации.</p><div class="price">от 2 000 ₽</div></div>
+      <div class="svc"><div class="ic">🌿</div><h3>Тримминг</h3><p>Породный тримминг жёсткошёрстных собак — фокстерьеры, шнауцеры, терьеры.</p><div class="price">от 2 500 ₽</div></div>
+      <div class="svc"><div class="ic">💨</div><h3>Экспресс-линька</h3><p>Вычёсывание подшёрстка пятью видами фурминаторов — минус пух в доме на месяцы.</p><div class="price">от 1 800 ₽</div></div>
+      <div class="svc"><div class="ic">🛁</div><h3>Гигиенический комплекс</h3><p>Купание, чистка ушей, подстригание когтей, обработка подушечек.</p><div class="price">от 1 200 ₽</div></div>
+      <div class="svc"><div class="ic">✨</div><h3>SPA-уход</h3><p>Маски для шерсти, восстановление после линьки, подготовка к выставке.</p><div class="price">от 800 ₽</div></div>
+    </div>
+    <div class="price-note">💬 Возьмём с собой кролика или морскую свинку — с ними тоже работаем. Актуальный прайс уточняйте по телефону или в WhatsApp.</div>
+  </div>
+</section>
+
+<!-- МАСТЕР -->
+<section class="master-sec" id="master">
+  <div class="wrap master-grid">
+    <div>
+      <h2>Мастер — Ольга</h2>
+      <p class="sub">«Стрижёмся у Ольги 9 лет», «мастер золотые руки», «наш персидский кот благодарит».</p>
+      <p>Более десяти лет груминга: от йорков до персидских котов. Клиенты приезжают из других районов и привозят питомцев «исправлять» после других мастеров.</p>
+      <p>Находит подход к каждому животному — собаке, коту, кролику. Подскажет, какими средствами ухаживать за шерстью дома, с учётом её особенностей.</p>
+      <div class="award-tags">
+        <span class="award-tag">🏆 Победитель выставок</span>
+        <span class="award-tag">🎖 Наградные розетты</span>
+        <span class="award-tag">📅 10+ лет опыта</span>
+      </div>
+    </div>
+    <div class="award-imgs">
+      <img src="assets/awards-1.jpg" alt="Стена наград и кубков груминг-салона">
+      <img src="assets/master.jpg" alt="Мастер Ольга с собакой клиента">
+    </div>
+  </div>
+</section>
+
+<!-- РАБОТЫ -->
+<section id="works">
+  <div class="wrap">
+    <h2>Работы мастера</h2>
+    <p class="sub">Реальные фото питомцев клиентов (с Яндекс.Карт).</p>
+    <div class="gal">
+      <img src="assets/work-terrier.jpg" alt="Тримминг фокстерьера">
+      <img src="assets/work-cat.jpg" alt="Кот после вычёсывания">
+      <img src="assets/work-spitz.jpg" alt="Шпиц на столе грумера">
+      <img src="assets/work-shihtzu.jpg" alt="Ши-тцу после стрижки">
+      <img src="assets/work-cat2.jpg" alt="Кот на прогулке после груминга">
+      <img src="assets/work-spitz2.jpg" alt="Стрижка шпица">
+      <img src="assets/inside-1.jpg" alt="Кабинет груминга">
+      <img src="assets/inside-2.jpg" alt="Клиент с питомцем в салоне">
+    </div>
+  </div>
+</section>
+
+<!-- ОТЗЫВЫ -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <h2>Отзывы клиентов</h2>
+    <p class="sub">Дословно, с Яндекс.Карт · рейтинг салона 4,4 из 51 оценки.</p>
+    <div class="rev-grid">
+      <div class="rev"><div class="stars">★★★★★</div><p>«Ольга первоклассный специалист с колоссальным опытом… В какой бы район Москвы я не переехала, песика буду привозить только в Одингрум!»</p><b>Аксана</b><small>11 января 2025</small></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>«Ольга, мастер золотые руки! Не первый год обращаемся к ней. Найдёт подход к каждому питомцу. Наш персидский кот Персик благодарит мастера Ольгу!»</p><b>Олег М.</b><small>22 августа 2024</small></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>«Замечательное место, собака как модель выходит после процедур! Давно сюда ходим, есть с чем сравнить — это лучший салон для питомцев. В таком виде хоть на конкурс красоты»</p><b>Анна Ромашкина</b><small>22 ноября 2024</small></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>«Замечательный салон — просто находка для нашего города! Отличный мастер, внимательна к пожеланиям, руки золотые!»</p><b>Серый волк</b><small>1 января 2021</small></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>«Отличный салон с демократичными ценами, учитывая такой уровень работы. Мастер вежливый, видно, что опытный, готов объяснить и проконсультировать»</p><b>Влад Б.</b><small>15 декабря 2020</small></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>«Ольга замечательный мастер. 9 лет являемся её клиентами)))»</p><b>Татьяна Соляник</b><small>12 октября 2022</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ЗАПИСЬ -->
+<section class="booking" id="booking">
+  <div class="wrap book-grid">
+    <div>
+      <h2>Онлайн-запись</h2>
+      <p class="sub">Оставьте заявку — перезвоним, согласуем день, время и ответим на вопросы. Или просто напишите в WhatsApp.</p>
+      <div class="queue-box">
+        ⚡ <b>Очередь почти на неделю вперёд</b> — так пишут сами клиенты. Онлайн-запись занимает минуту: выбираете удобный день, а мы подтверждаем время и держим окошко за вами.
+      </div>
+      <div class="queue-box">
+        🗓 <b>График:</b> среда — воскресенье, 10:00–19:00. Понедельник и вторник — выходные.
+      </div>
+    </div>
+    <form id="bookForm">
+      <div class="fld">
+        <label>Услуга</label>
+        <select id="fService">
+          <option>Стрижка собаки</option>
+          <option>Стрижка кошки</option>
+          <option>Тримминг</option>
+          <option>Экспресс-линька</option>
+          <option>Гигиенический комплекс</option>
+          <option>SPA-уход</option>
+          <option>Консультация</option>
+        </select>
+      </div>
+      <div class="fld-row">
+        <div class="fld"><label>Питомец</label><input id="fPet" placeholder="Напр.: шпиц Малыш"></div>
+        <div class="fld"><label>Ваше имя</label><input id="fName" placeholder="Имя"></div>
+      </div>
+      <div class="fld-row">
+        <div class="fld"><label>Телефон</label><input id="fPhone" type="tel" placeholder="+7 ___ ___-__-__"></div>
+        <div class="fld"><label>Желаемый день</label><input id="fDay" placeholder="Напр.: суббота"></div>
+      </div>
+      <div class="fld"><label>Комментарий (необязательно)</label><input id="fNote" placeholder="Порода, характер, пожелания"></div>
+      <div class="form-btns">
+        <button type="button" class="btn" id="btnCopy">Скопировать заявку</button>
+        <a class="btn gold" id="btnWa" href="https://wa.me/79013311500" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+      </div>
+      <div class="hint">Заявка никуда не отправляется автоматически — вы сами пересылаете её нам в WhatsApp или по телефону +7 (901) 331-15-00.</div>
+    </form>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section id="contacts">
+  <div class="wrap">
+    <h2>Контакты</h2>
+    <p class="sub">Мы на бульваре Любы Новосёловой — рядом с «Оптикой», вход с улицы.</p>
+    <div class="contacts-grid">
+      <div>
+        <div class="c-item"><div class="ic">📍</div><div><b>Адрес</b><span>Одинцово, бульвар Любы Новосёловой, 18</span></div></div>
+        <div class="c-item"><div class="ic">📞</div><div><b>Телефон</b><a href="tel:+79013311500">+7 (901) 331-15-00</a></div></div>
+        <div class="c-item"><div class="ic">💬</div><div><b>Мессенджеры</b><a href="https://wa.me/79013311500" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://viber.click/89013311500" target="_blank" rel="noopener">Viber</a></div></div>
+        <div class="c-item"><div class="ic">🗓</div><div><b>График</b><span>ср–вс: 10:00–19:00 · пн, вт: выходной</span></div></div>
+        <div class="c-item"><div class="ic">🅿️</div><div><b>Парковка</b><span>парковка рядом (в час пик место найти можно)</span></div></div>
+        <div class="c-item"><div class="ic">💳</div><div><b>Оплата</b><span>наличные или карта</span></div></div>
+        <div class="c-item"><div class="ic">🐾</div><div><b>Принимаем</b><span>собак, кошек, кроликов, морских свинок</span></div></div>
+      </div>
+      <div class="map-ph"><img src="assets/facade.jpg" alt="Фасад здания, бульвар Любы Новосёловой, 18"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>Одингрум</b> · груминг-салон · Одинцово, бул. Любы Новосёловой, 18 · <a href="tel:+79013311500" style="color:#fff">+7 (901) 331-15-00</a>
+    <div style="margin-top:8px;opacity:.55">Демо-версия сайта · цены и график уточняйте у мастера</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var form = document.getElementById('bookForm');
+  function buildMsg(){
+    var v = function(id){ return (document.getElementById(id).value || '').trim(); };
+    var lines = [
+      'Здравствуйте! Заявка с сайта Одингрум:',
+      '• Услуга: ' + v('fService'),
+      '• Питомец: ' + (v('fPet') || '—'),
+      '• Имя: ' + (v('fName') || '—'),
+      '• Телефон: ' + (v('fPhone') || '—'),
+      '• Желаемый день: ' + (v('fDay') || '—')
+    ];
+    if (v('fNote')) lines.push('• Комментарий: ' + v('fNote'));
+    return lines.join('\n');
+  }
+  document.getElementById('btnCopy').addEventListener('click', function(){
+    var msg = buildMsg();
+    var done = function(){
+      var b = document.getElementById('btnCopy');
+      b.textContent = '✓ Скопировано'; b.style.background = '#c8a24a';
+      setTimeout(function(){ b.textContent = 'Скопировать заявку'; b.style.background = ''; }, 2500);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(msg).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = msg; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e) {}
+      document.body.removeChild(ta);
+    }
+  });
+  form.addEventListener('input', function(){
+    document.getElementById('btnWa').href = 'https://wa.me/79013311500?text=' + encodeURIComponent(buildMsg());
+  });
+  form.dispatchEvent(new Event('input'));
+})();
+</script>
+
+</body>
+</html>
